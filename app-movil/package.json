@@ -1,0 +1,16 @@
+{
+  "dependencies": {
+    "@expo/webpack-config": "^18.0.0",
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "expo": "^55.0.6",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "react-native": "0.83.2",
+    "react-native-web": "^0.21.0",
+    "webpack-dev-server": "^5.2.3"
+  },
+  "devDependencies": {
+    "@types/react": "~19.2.10",
+    "typescript": "^5.1.6"
+  }
+}
